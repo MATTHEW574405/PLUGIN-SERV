@@ -1,0 +1,10 @@
+name: AetherClearLag
+version: 1.0.0
+main: fr.aether.clearlag.ClearLagPlugin
+api-version: '1.21'
+author: AetherSMP
+description: "Nettoyage intelligent des entites au sol avec compte a rebours et optimisation TPS"
+commands:
+  clearlag:
+    description: "Commande principale du module AetherClearLag"
+    usage: "/clearlag"

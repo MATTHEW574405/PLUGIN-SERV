@@ -1,0 +1,10 @@
+name: AetherShop
+version: 1.0.0
+main: fr.aether.shop.ShopPlugin
+api-version: '1.21'
+author: AetherSMP
+description: "Boutique serveur complete en interface graphique (/shop) par categories"
+commands:
+  shop:
+    description: "Commande principale du module AetherShop"
+    usage: "/shop"

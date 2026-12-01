@@ -1,0 +1,10 @@
+name: AetherQuests
+version: 1.0.0
+main: fr.aether.quests.QuestsPlugin
+api-version: '1.21'
+author: AetherSMP
+description: "Quetes journalieres et hebdomadaires automatiques avec recompenses"
+commands:
+  quests:
+    description: "Commande principale du module AetherQuests"
+    usage: "/quests"

@@ -1,0 +1,10 @@
+name: AetherTotems
+version: 1.0.0
+main: fr.aether.totems.TotemsPlugin
+api-version: '1.21'
+author: AetherSMP
+description: "Totems de territoire posables donnant regeneration aux allies et lenteur aux ennemis"
+commands:
+  totems:
+    description: "Commande principale du module AetherTotems"
+    usage: "/totems"

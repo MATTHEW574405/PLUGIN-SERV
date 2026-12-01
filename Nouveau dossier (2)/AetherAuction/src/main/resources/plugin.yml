@@ -1,0 +1,10 @@
+name: AetherAuction
+version: 1.0.0
+main: fr.aether.auction.AuctionPlugin
+api-version: '1.21'
+author: AetherSMP
+description: "Hotel des ventes global en GUI (/ah) pour vendre et acheter entre joueurs"
+commands:
+  auction:
+    description: "Commande principale du module AetherAuction"
+    usage: "/auction"

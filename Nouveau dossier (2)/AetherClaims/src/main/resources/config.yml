@@ -1,0 +1,4 @@
+# Configuration de AetherClaims (Clans & SMP)
+enabled: true
+prefix: "<gradient:#8A2BE2:#00FFFF>[AetherClaims]</gradient> "
+server-ip: "play.aethersmp.fr"

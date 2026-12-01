@@ -1,0 +1,10 @@
+name: AetherSafeZone
+version: 1.0.0
+main: fr.aether.safezone.SafeZonePlugin
+api-version: '1.21'
+author: AetherSMP
+description: "Barriere visuelle de verre rouge empechant les joueurs en combat d'entrer au spawn"
+commands:
+  safezone:
+    description: "Commande principale du module AetherSafeZone"
+    usage: "/safezone"

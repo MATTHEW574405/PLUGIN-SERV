@@ -1,0 +1,4 @@
+# Configuration de AetherBackup (Securite & QoL)
+enabled: true
+prefix: "<gradient:#8A2BE2:#00FFFF>[AetherBackup]</gradient> "
+server-ip: "play.aethersmp.fr"

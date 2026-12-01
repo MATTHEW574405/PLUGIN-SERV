@@ -1,0 +1,4 @@
+# Configuration de AetherMod (Securite & QoL)
+enabled: true
+prefix: "<gradient:#8A2BE2:#00FFFF>[AetherMod]</gradient> "
+server-ip: "play.aethersmp.fr"

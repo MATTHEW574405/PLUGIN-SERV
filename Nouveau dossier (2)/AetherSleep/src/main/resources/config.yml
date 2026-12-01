@@ -1,0 +1,4 @@
+# Configuration de AetherSleep (Securite & QoL)
+enabled: true
+prefix: "<gradient:#8A2BE2:#00FFFF>[AetherSleep]</gradient> "
+server-ip: "play.aethersmp.fr"

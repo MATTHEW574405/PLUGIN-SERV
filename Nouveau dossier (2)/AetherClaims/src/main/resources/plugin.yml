@@ -1,0 +1,10 @@
+name: AetherClaims
+version: 1.0.0
+main: fr.aether.claims.ClaimsPlugin
+api-version: '1.21'
+author: AetherSMP
+description: "Protection de chunks a la pelle en or avec gestion des permissions d'allies"
+commands:
+  claims:
+    description: "Commande principale du module AetherClaims"
+    usage: "/claims"

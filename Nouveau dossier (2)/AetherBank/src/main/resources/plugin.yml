@@ -1,0 +1,10 @@
+name: AetherBank
+version: 1.0.0
+main: fr.aether.bank.BankPlugin
+api-version: '1.21'
+author: AetherSMP
+description: "Banque physique et virtuelle avec interets horaires et protection contre la mort"
+commands:
+  bank:
+    description: "Commande principale du module AetherBank"
+    usage: "/bank"

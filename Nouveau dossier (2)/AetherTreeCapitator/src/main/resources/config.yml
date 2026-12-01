@@ -1,0 +1,4 @@
+# Configuration de AetherTreeCapitator (Securite & QoL)
+enabled: true
+prefix: "<gradient:#8A2BE2:#00FFFF>[AetherTreeCapitator]</gradient> "
+server-ip: "play.aethersmp.fr"

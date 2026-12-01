@@ -1,0 +1,10 @@
+name: AetherTrade
+version: 1.0.0
+main: fr.aether.trade.TradePlugin
+api-version: '1.21'
+author: AetherSMP
+description: "Echange securise joueur-a-joueur (/trade) en inventaire double avec validation"
+commands:
+  trade:
+    description: "Commande principale du module AetherTrade"
+    usage: "/trade"

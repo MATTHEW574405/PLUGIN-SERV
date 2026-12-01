@@ -1,0 +1,4 @@
+# Configuration de AetherCrates (Clans & SMP)
+enabled: true
+prefix: "<gradient:#8A2BE2:#00FFFF>[AetherCrates]</gradient> "
+server-ip: "play.aethersmp.fr"

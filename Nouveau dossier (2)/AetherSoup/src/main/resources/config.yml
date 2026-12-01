@@ -1,0 +1,4 @@
+# Configuration de AetherSoup (PvP & Combat)
+enabled: true
+prefix: "<gradient:#8A2BE2:#00FFFF>[AetherSoup]</gradient> "
+server-ip: "play.aethersmp.fr"

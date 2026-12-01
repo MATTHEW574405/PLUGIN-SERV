@@ -1,0 +1,10 @@
+name: AetherSit
+version: 1.0.0
+main: fr.aether.sit.SitPlugin
+api-version: '1.21'
+author: AetherSMP
+description: "Possibilite de s'asseoir sur les escaliers, dalles et tapis (/sit)"
+commands:
+  sit:
+    description: "Commande principale du module AetherSit"
+    usage: "/sit"

@@ -1,0 +1,4 @@
+# Configuration de AetherSit (Securite & QoL)
+enabled: true
+prefix: "<gradient:#8A2BE2:#00FFFF>[AetherSit]</gradient> "
+server-ip: "play.aethersmp.fr"

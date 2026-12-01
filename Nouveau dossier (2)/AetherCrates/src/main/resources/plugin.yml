@@ -1,0 +1,10 @@
+name: AetherCrates
+version: 1.0.0
+main: fr.aether.crates.CratesPlugin
+api-version: '1.21'
+author: AetherSMP
+description: "Caisses mysteres au spawn avec animation roulette et cles gagnables en jeu"
+commands:
+  crates:
+    description: "Commande principale du module AetherCrates"
+    usage: "/crates"

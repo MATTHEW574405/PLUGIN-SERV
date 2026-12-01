@@ -1,0 +1,4 @@
+# Configuration de AetherBackpacks (Securite & QoL)
+enabled: true
+prefix: "<gradient:#8A2BE2:#00FFFF>[AetherBackpacks]</gradient> "
+server-ip: "play.aethersmp.fr"

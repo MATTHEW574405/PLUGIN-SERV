@@ -1,0 +1,10 @@
+name: AetherJobs
+version: 1.0.0
+main: fr.aether.jobs.JobsPlugin
+api-version: '1.21'
+author: AetherSMP
+description: "Metiers (Mineur, Chasseur, Bucheron, Fermier) rapportant de l'argent et de l'XP"
+commands:
+  jobs:
+    description: "Commande principale du module AetherJobs"
+    usage: "/jobs"

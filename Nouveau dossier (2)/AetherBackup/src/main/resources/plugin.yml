@@ -1,0 +1,10 @@
+name: AetherBackup
+version: 1.0.0
+main: fr.aether.backup.BackupPlugin
+api-version: '1.21'
+author: AetherSMP
+description: "Sauvegarde automatique des donnees joueurs et mondes toutes les 30 minutes"
+commands:
+  backup:
+    description: "Commande principale du module AetherBackup"
+    usage: "/backup"
