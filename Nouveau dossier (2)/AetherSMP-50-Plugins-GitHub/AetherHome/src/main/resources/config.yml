@@ -1,0 +1,4 @@
+# Configuration de AetherHome (Core & UI)
+enabled: true
+prefix: "<gradient:#8A2BE2:#00FFFF>[AetherHome]</gradient> "
+server-ip: "play.aethersmp.fr"

@@ -1,0 +1,4 @@
+# Configuration de AetherCombatTag (PvP & Combat)
+enabled: true
+prefix: "<gradient:#8A2BE2:#00FFFF>[AetherCombatTag]</gradient> "
+server-ip: "play.aethersmp.fr"

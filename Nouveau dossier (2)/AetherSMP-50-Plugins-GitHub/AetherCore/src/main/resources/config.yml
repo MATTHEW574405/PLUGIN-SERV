@@ -1,0 +1,4 @@
+# Configuration de AetherCore (Core & UI)
+enabled: true
+prefix: "<gradient:#8A2BE2:#00FFFF>[AetherCore]</gradient> "
+server-ip: "play.aethersmp.fr"

@@ -1,0 +1,10 @@
+name: AetherWarps
+version: 1.0.0
+main: fr.aether.warps.WarpsPlugin
+api-version: '1.21'
+author: AetherSMP
+description: "Points de teleportation publics (/warp, /setwarp, /delwarp) avec menu GUI"
+commands:
+  warps:
+    description: "Commande principale du module AetherWarps"
+    usage: "/warps"

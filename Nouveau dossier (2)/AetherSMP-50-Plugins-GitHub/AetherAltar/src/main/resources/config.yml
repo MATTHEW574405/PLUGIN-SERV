@@ -1,0 +1,4 @@
+# Configuration de AetherAltar (Twist Eclipse)
+enabled: true
+prefix: "<gradient:#8A2BE2:#00FFFF>[AetherAltar]</gradient> "
+server-ip: "play.aethersmp.fr"

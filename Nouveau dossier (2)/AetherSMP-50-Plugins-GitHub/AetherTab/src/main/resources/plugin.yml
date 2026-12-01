@@ -1,0 +1,10 @@
+name: AetherTab
+version: 1.0.0
+main: fr.aether.tab.TabPlugin
+api-version: '1.21'
+author: AetherSMP
+description: "Tablist animee avec header/footer, grades, ping, TPS et prefixe de clan"
+commands:
+  tab:
+    description: "Commande principale du module AetherTab"
+    usage: "/tab"

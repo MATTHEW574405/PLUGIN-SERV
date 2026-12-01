@@ -1,0 +1,10 @@
+name: AetherRelics
+version: 1.0.0
+main: fr.aether.relics.RelicsPlugin
+api-version: '1.21'
+author: AetherSMP
+description: "10 Reliques mythiques craftables avec pouvoirs actifs (Dash, Onde de choc, Invisibilite)"
+commands:
+  relics:
+    description: "Commande principale du module AetherRelics"
+    usage: "/relics"

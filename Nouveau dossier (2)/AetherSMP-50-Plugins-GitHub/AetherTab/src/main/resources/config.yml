@@ -1,0 +1,4 @@
+# Configuration de AetherTab (Core & UI)
+enabled: true
+prefix: "<gradient:#8A2BE2:#00FFFF>[AetherTab]</gradient> "
+server-ip: "play.aethersmp.fr"

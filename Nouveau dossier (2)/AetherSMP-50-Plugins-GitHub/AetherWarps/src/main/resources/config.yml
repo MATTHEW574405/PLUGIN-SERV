@@ -1,0 +1,4 @@
+# Configuration de AetherWarps (Core & UI)
+enabled: true
+prefix: "<gradient:#8A2BE2:#00FFFF>[AetherWarps]</gradient> "
+server-ip: "play.aethersmp.fr"

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>fr.aether</groupId>
+    <artifactId>AetherSMP-Suite</artifactId>
+    <version>1.0.0</version>
+    <packaging>pom</packaging>
+
+    <name>AetherSMP - Suite de 50 Plugins</name>
+    <description>Suite complete de 50 plugins Minecraft Paper 1.21.x avec Twist Eclipse & PvP</description>
+
+    <properties>
+        <maven.compiler.release>21</maven.compiler.release>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+    <repositories>
+        <repository>
+            <id>papermc</id>
+            <url>https://repo.papermc.io/repository/maven-public/</url>
+        </repository>
+    </repositories>
+
+    <dependencies>
+        <dependency>
+            <groupId>io.papermc.paper</groupId>
+            <artifactId>paper-api</artifactId>
+            <version>1.21.4-R0.1-SNAPSHOT</version>
+            <scope>provided</scope>
+        </dependency>
+    </dependencies>
+
+    <modules>
+        <module>AetherScoreboard</module>
+        <module>AetherTab</module>
+        <module>AetherCore</module>
+        <module>AetherChat</module>
+        <module>AetherRanks</module>
+        <module>AetherJoin</module>
+        <module>AetherEconomy</module>
+        <module>AetherHome</module>
+        <module>AetherTPA</module>
+        <module>AetherWarps</module>
+        <module>AetherEclipse</module>
+        <module>AetherSouls</module>
+        <module>AetherRelics</module>
+        <module>AetherBloodMoon</module>
+        <module>AetherRifts</module>
+        <module>AetherCurses</module>
+        <module>AetherTotems</module>
+        <module>AetherBounties</module>
+        <module>AetherGravity</module>
+        <module>AetherAltar</module>
+        <module>AetherCombatTag</module>
+        <module>AetherDuels</module>
+        <module>AetherKOTH</module>
+        <module>AetherKillstreaks</module>
+        <module>AetherCrystalNerf</module>
+        <module>AetherSoup</module>
+        <module>AetherKnockback</module>
+        <module>AetherHitStats</module>
+        <module>AetherSafeZone</module>
+        <module>AetherLootChest</module>
+        <module>AetherClans</module>
+        <module>AetherClaims</module>
+        <module>AetherAuction</module>
+        <module>AetherShop</module>
+        <module>AetherJobs</module>
+        <module>AetherSkills</module>
+        <module>AetherCrates</module>
+        <module>AetherTrade</module>
+        <module>AetherQuests</module>
+        <module>AetherBank</module>
+        <module>AetherAntiCheat</module>
+        <module>AetherMod</module>
+        <module>AetherClearLag</module>
+        <module>AetherTreeCapitator</module>
+        <module>AetherVeinMiner</module>
+        <module>AetherBackpacks</module>
+        <module>AetherSleep</module>
+        <module>AetherSit</module>
+        <module>AetherHolograms</module>
+        <module>AetherBackup</module>
+    </modules>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>3.14.0</version>
+            </plugin>
+        </plugins>
+    </build>
+</project>
