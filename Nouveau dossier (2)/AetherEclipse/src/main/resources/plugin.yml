@@ -1,0 +1,10 @@
+name: AetherEclipse
+version: 1.0.0
+main: fr.aether.eclipse.EclipsePlugin
+api-version: '1.21'
+author: AetherSMP
+description: "Cycle d'Eclipse Solaire toutes les 2h : mobs mutants, drop x2 et PvP actif partout"
+commands:
+  eclipse:
+    description: "Commande principale du module AetherEclipse"
+    usage: "/eclipse"

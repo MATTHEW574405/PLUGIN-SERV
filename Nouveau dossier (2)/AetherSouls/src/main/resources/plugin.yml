@@ -1,0 +1,10 @@
+name: AetherSouls
+version: 1.0.0
+main: fr.aether.souls.SoulsPlugin
+api-version: '1.21'
+author: AetherSMP
+description: "Vol d'ames en PvP : tuer un joueur vole 1 coeur permanent (max 20 coeurs) et drop un Cristal d'Ame"
+commands:
+  souls:
+    description: "Commande principale du module AetherSouls"
+    usage: "/souls"

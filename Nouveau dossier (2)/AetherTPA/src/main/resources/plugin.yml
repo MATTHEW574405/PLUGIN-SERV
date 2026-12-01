@@ -1,0 +1,10 @@
+name: AetherTPA
+version: 1.0.0
+main: fr.aether.tpa.TpaPlugin
+api-version: '1.21'
+author: AetherSMP
+description: "Systeme de teleportation entre joueurs (/tpa, /tpaccept, /tpdeny)"
+commands:
+  tpa:
+    description: "Commande principale du module AetherTPA"
+    usage: "/tpa"

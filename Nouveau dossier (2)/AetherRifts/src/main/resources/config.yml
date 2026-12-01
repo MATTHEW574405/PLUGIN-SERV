@@ -1,0 +1,4 @@
+# Configuration de AetherRifts (Twist Eclipse)
+enabled: true
+prefix: "<gradient:#8A2BE2:#00FFFF>[AetherRifts]</gradient> "
+server-ip: "play.aethersmp.fr"

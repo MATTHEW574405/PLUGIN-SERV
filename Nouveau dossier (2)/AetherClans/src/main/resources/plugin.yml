@@ -1,0 +1,10 @@
+name: AetherClans
+version: 1.0.0
+main: fr.aether.clans.ClansPlugin
+api-version: '1.21'
+author: AetherSMP
+description: "Creation de clans (/clan create, /clan invite, /clan home, /clan chat) et guerres"
+commands:
+  clans:
+    description: "Commande principale du module AetherClans"
+    usage: "/clans"

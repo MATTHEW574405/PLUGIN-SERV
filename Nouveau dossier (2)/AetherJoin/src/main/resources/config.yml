@@ -1,0 +1,4 @@
+# Configuration de AetherJoin (Core & UI)
+enabled: true
+prefix: "<gradient:#8A2BE2:#00FFFF>[AetherJoin]</gradient> "
+server-ip: "play.aethersmp.fr"

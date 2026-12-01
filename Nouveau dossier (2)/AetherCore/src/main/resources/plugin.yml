@@ -1,0 +1,10 @@
+name: AetherCore
+version: 1.0.0
+main: fr.aether.core.CorePlugin
+api-version: '1.21'
+author: AetherSMP
+description: "Commandes essentielles (/spawn, /fly, /heal, /feed, /gamemode, /invsee)"
+commands:
+  core:
+    description: "Commande principale du module AetherCore"
+    usage: "/core"

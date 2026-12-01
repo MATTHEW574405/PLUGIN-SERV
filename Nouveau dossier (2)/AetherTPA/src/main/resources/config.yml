@@ -1,0 +1,4 @@
+# Configuration de AetherTPA (Core & UI)
+enabled: true
+prefix: "<gradient:#8A2BE2:#00FFFF>[AetherTPA]</gradient> "
+server-ip: "play.aethersmp.fr"

@@ -1,0 +1,4 @@
+# Configuration de AetherCrystalNerf (PvP & Combat)
+enabled: true
+prefix: "<gradient:#8A2BE2:#00FFFF>[AetherCrystalNerf]</gradient> "
+server-ip: "play.aethersmp.fr"

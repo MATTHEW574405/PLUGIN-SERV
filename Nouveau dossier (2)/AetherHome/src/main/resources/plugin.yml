@@ -1,0 +1,10 @@
+name: AetherHome
+version: 1.0.0
+main: fr.aether.home.HomePlugin
+api-version: '1.21'
+author: AetherSMP
+description: "Gestion des residences (/sethome, /home, /delhome) avec delai de teleportation"
+commands:
+  home:
+    description: "Commande principale du module AetherHome"
+    usage: "/home"

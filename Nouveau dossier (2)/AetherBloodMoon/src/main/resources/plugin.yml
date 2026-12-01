@@ -1,0 +1,10 @@
+name: AetherBloodMoon
+version: 1.0.0
+main: fr.aether.bloodmoon.BloodMoonPlugin
+api-version: '1.21'
+author: AetherSMP
+description: "Lunes de Sang aleatoires la nuit : zombies rapides, meteores et coffres legendaires"
+commands:
+  bloodmoon:
+    description: "Commande principale du module AetherBloodMoon"
+    usage: "/bloodmoon"

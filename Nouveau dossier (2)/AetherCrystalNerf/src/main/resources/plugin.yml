@@ -1,0 +1,10 @@
+name: AetherCrystalNerf
+version: 1.0.0
+main: fr.aether.crystalnerf.CrystalNerfPlugin
+api-version: '1.21'
+author: AetherSMP
+description: "Equilibrage du PvP Cristal/Ancre pour garder des combats dynamiques et skill-based"
+commands:
+  crystalnerf:
+    description: "Commande principale du module AetherCrystalNerf"
+    usage: "/crystalnerf"
